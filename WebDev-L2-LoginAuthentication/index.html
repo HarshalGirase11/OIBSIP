@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Authentication System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div id="registerSection" class="form-box">
+            <h1>Create Account</h1>
+            <p>Register to get started</p>
+
+            <form id="registerForm">
+                <input type="text" id="registerName" placeholder="Full Name" required>
+
+                <input type="email" id="registerEmail" placeholder="Email Address" required>
+
+                <input type="password" id="registerPassword" placeholder="Password (Minimum 8 characters)" required>
+
+                <button type="submit">Register</button>
+            </form>
+
+            <p class="switch-text">
+                Already have an account?
+                <a href="#" id="showLogin">Login</a>
+            </p>
+
+            <p id="registerMessage" class="message"></p>
+        </div>
+
+        <div id="loginSection" class="form-box hidden">
+            <h1>Welcome Back</h1>
+            <p>Login to your account</p>
+
+            <form id="loginForm">
+                <input type="email" id="loginEmail" placeholder="Email Address" required>
+
+                <input type="password" id="loginPassword" placeholder="Password" required>
+
+                <button type="submit">Login</button>
+            </form>
+
+            <p class="switch-text">
+                Don't have an account?
+                <a href="#" id="showRegister">Register</a>
+            </p>
+
+            <p id="loginMessage" class="message"></p>
+        </div>
+
+        <div id="dashboardSection" class="form-box hidden">
+            <h1>Dashboard</h1>
+            <p id="welcomeMessage"></p>
+
+            <h2>Login Successful!</h2>
+            <p>Welcome to your dashboard.</p>
+
+            <button id="logoutBtn">Logout</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,259 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f5f7fa;
+    color: #263238;
+    line-height: 1.7;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(5, 25, 45, 0.75), rgba(5, 25, 45, 0.85)),
+        url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1600')
+        center/cover no-repeat;
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+}
+
+.navbar h2 {
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.navbar a:hover {
+    color: #ffbd59;
+}
+
+.hero-content {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.subtitle {
+    color: #ffbd59;
+    font-weight: 600;
+    letter-spacing: 5px;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 {
+    font-size: clamp(35px, 6vw, 70px);
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #ffbd59;
+    color: #172b3a;
+    padding: 13px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* Common Sections */
+.section {
+    padding: 80px 8%;
+}
+
+.section h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #12344d;
+    margin-bottom: 45px;
+}
+
+/* About Section */
+.about {
+    background: white;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.image-box img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.about-text p {
+    margin-bottom: 18px;
+    font-size: 16px;
+    color: #53636f;
+}
+
+/* Timeline */
+.timeline {
+    background: #eef3f8;
+}
+
+.timeline-container {
+    max-width: 800px;
+    margin: auto;
+    border-left: 3px solid #ffbd59;
+    padding-left: 30px;
+}
+
+.timeline-item {
+    position: relative;
+    background: white;
+    padding: 22px 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background: #ffbd59;
+    border: 3px solid white;
+    border-radius: 50%;
+    left: -42px;
+    top: 25px;
+}
+
+.timeline-item span {
+    color: #e49a2f;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.timeline-item h3 {
+    color: #12344d;
+    margin: 5px 0;
+}
+
+/* Quote */
+.quote {
+    text-align: center;
+    background: #12344d;
+    color: white;
+}
+
+.quote h2 {
+    color: #ffbd59;
+}
+
+.quote blockquote {
+    max-width: 850px;
+    margin: auto;
+    font-size: clamp(20px, 3vw, 30px);
+    font-style: italic;
+    line-height: 1.6;
+}
+
+.quote p {
+    margin-top: 20px;
+    color: #ffbd59;
+    font-weight: 600;
+}
+
+/* Footer */
+footer {
+    background: #091c2a;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 20px 5%;
+    }
+
+    .navbar h2 {
+        font-size: 17px;
+    }
+
+    .section {
+        padding: 55px 6%;
+    }
+
+    .section h2 {
+        font-size: 26px;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .image-box img {
+        max-height: 350px;
+    }
+
+    .timeline-container {
+        padding-left: 25px;
+    }
+
+    .timeline-item::before {
+        left: -37px;
+    }
+}
+
+@media (max-width: 480px) {
+    .subtitle {
+        font-size: 12px;
+        letter-spacing: 3px;
+    }
+
+    .hero-content p {
+        font-size: 17px;
+    }
+
+    .timeline-item {
+        padding: 18px;
+    }
+}
